@@ -232,6 +232,7 @@ function validateProductPatch(body) {
         patch.name = body.name.trim();
     }
 
+
     if ("description" in body) {
         const description = typeof body.description === "string"
             ? body.description
@@ -706,3 +707,9 @@ const server = http.createServer(async (req, res) => {
 server.listen(PORT, () => {
     console.log(`Сервер запущен: http://localhost:${PORT}`);
 });
+
+
+function fibonacci(n: number): number {
+    if (n <= 1) return n;
+return 
+}
