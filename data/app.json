@@ -4,56 +4,182 @@
       "id": 1,
       "login": "anna",
       "email": "anna@example.com",
-      "password_salt": "bffaa75e9ef7f962",
-      "password_hash": "5d9dd98fb57220c8fd47c5762097da229bda18c433c2f4611a43d9fa517d1a8d",
+      "password_salt": "23703912e25b4217",
+      "password_hash": "d1a49c1b5c1edc2e64465819708781659bd9959404960582c0a325bb0bd577de",
       "first_name": "Анна",
       "last_name": "Покупателева",
       "role": "user",
       "is_blocked": 0,
-      "created_at": "2026-10-24T20:25:45.035Z",
-      "updated_at": "2026-10-24T20:25:45.035Z"
+      "created_at": "2026-10-28T07:32:49.034Z",
+      "updated_at": "2026-10-28T07:32:49.034Z"
     },
     {
       "id": 2,
       "login": "boris",
       "email": "boris@example.com",
-      "password_salt": "5184db1c6ab360fe",
-      "password_hash": "90989c33e30d878a67e7b5beaccd11a22afddda34378ae9070ac93451535a0f7",
+      "password_salt": "9d030b7f7387671b",
+      "password_hash": "0576b21c5d564d0d07f98b0c90758530ad08fc0fd3678819670f3fd5deef6b0d",
       "first_name": "Борис",
       "last_name": "Бывший",
       "role": "user",
       "is_blocked": 1,
-      "created_at": "2026-10-24T20:25:45.035Z",
-      "updated_at": "2026-10-24T20:25:45.035Z"
+      "created_at": "2026-10-28T07:32:49.034Z",
+      "updated_at": "2026-10-28T07:32:49.034Z"
     },
     {
       "id": 3,
       "login": "kira",
       "email": "kira@example.com",
-      "password_salt": "5b26e663d5d090a9",
-      "password_hash": "2bc812295a322d8910d89f4d9f7e4a00c297d934388d6a25d06305d0ebe72f9b",
+      "password_salt": "e789f09d0f5af0cf",
+      "password_hash": "a7c088dd76b89ab8c5691dfdcdc5c56d0f11ee5ed26b8255cd0b28019e8a3ad3",
       "first_name": "Кира",
       "last_name": "Админова",
       "role": "admin",
       "is_blocked": 0,
-      "created_at": "2026-10-24T20:25:45.035Z",
-      "updated_at": "2026-10-24T20:25:45.035Z"
+      "created_at": "2026-10-28T07:32:49.034Z",
+      "updated_at": "2026-10-28T07:32:49.034Z"
     }
   ],
   "sessions": [
     {
       "id": 1,
       "user_id": 1,
-      "token": "481ef898c581ff0cb2bda5241eea80dc928fa1e006f32f2a55663d6226f8020b",
-      "expires_at": "2026-10-24T22:25:45.372Z",
-      "created_at": "2026-10-24T20:25:45.372Z"
+      "token": "a52d160a96e76c501f23952271e4fb75e675c3c458c4818e45b5119e41b74287",
+      "expires_at": "2026-10-28T09:32:50.942Z",
+      "created_at": "2026-10-28T07:32:50.942Z"
     },
     {
       "id": 2,
       "user_id": 1,
-      "token": "a4585b9cf5d573b0ba45c61bc27d7121dc53dc27a2a14d008eda4a16a5d71b44",
-      "expires_at": "2026-10-24T22:26:06.841Z",
-      "created_at": "2026-10-24T20:26:06.841Z"
+      "token": "d372dc6f32712a433bc855f04a97e2413ca251464bade2b5bba5ffc18a857836",
+      "expires_at": "2026-10-28T09:49:09.347Z",
+      "created_at": "2026-10-28T07:49:09.347Z"
+    },
+    {
+      "id": 3,
+      "user_id": 1,
+      "token": "e5692e424e46689cf25da0403f29a34966ef9771b568cc6cbf8d8886f1cac66b",
+      "expires_at": "2026-10-28T10:19:40.099Z",
+      "created_at": "2026-10-28T08:19:40.099Z"
+    },
+    {
+      "id": 4,
+      "user_id": 1,
+      "token": "d2a037fbbadef99c844417e4f397c97d2d7046b93f2c0222ca6d7f983919fd35",
+      "expires_at": "2026-10-28T10:20:37.940Z",
+      "created_at": "2026-10-28T08:20:37.940Z"
+    },
+    {
+      "id": 5,
+      "user_id": 1,
+      "token": "6c47b7846c9f5b40b9b0d15c581c94f450803e58c4de98be758edfa64b9d0905",
+      "expires_at": "2026-10-28T10:21:34.462Z",
+      "created_at": "2026-10-28T08:21:34.462Z"
+    },
+    {
+      "id": 6,
+      "user_id": 1,
+      "token": "a1c3fdd934a0baaf17fa75e78e79055ef1565bf4cf519882434572d2c5c767be",
+      "expires_at": "2026-10-28T10:22:49.939Z",
+      "created_at": "2026-10-28T08:22:49.939Z"
+    },
+    {
+      "id": 7,
+      "user_id": 1,
+      "token": "26f07ce4b9af5d8a84ea771f4acf338a6e2e1c560b7ebdee799604ee10d00d7c",
+      "expires_at": "2026-10-28T10:23:11.553Z",
+      "created_at": "2026-10-28T08:23:11.553Z"
+    },
+    {
+      "id": 8,
+      "user_id": 1,
+      "token": "0c1768748e1e3e286d5ffea6d0cf72f3d84e49f42e6ce84ec0b403589eaf520e",
+      "expires_at": "2026-10-28T10:24:12.027Z",
+      "created_at": "2026-10-28T08:24:12.027Z"
+    },
+    {
+      "id": 9,
+      "user_id": 1,
+      "token": "c555506346bb299287f335d93c2e2325b290d480e3f3fcd9e53f9f0d4fbdfb79",
+      "expires_at": "2026-10-28T15:54:17.473Z",
+      "created_at": "2026-10-28T13:54:17.473Z"
+    },
+    {
+      "id": 10,
+      "user_id": 1,
+      "token": "4f3749acb63dc2d586896aa7a8fda9eedf0bdda79e00c7a1f4cd7af681b58278",
+      "expires_at": "2026-10-28T16:13:21.659Z",
+      "created_at": "2026-10-28T14:13:21.659Z"
+    },
+    {
+      "id": 11,
+      "user_id": 1,
+      "token": "9285dc77cdd22bef55c8bfd36060d276a499c1f49cd3d47cfb594a59ee239ba8",
+      "expires_at": "2026-10-28T16:51:41.291Z",
+      "created_at": "2026-10-28T14:51:41.291Z"
+    },
+    {
+      "id": 12,
+      "user_id": 1,
+      "token": "59ccf122b7ddf6df1720e5cb6a250f16a9290d5478a70dea7a2f3c4d486a9987",
+      "expires_at": "2026-10-28T16:56:02.135Z",
+      "created_at": "2026-10-28T14:56:02.135Z"
+    },
+    {
+      "id": 13,
+      "user_id": 1,
+      "token": "1e6773d3346f8f7e001c6d3e7bc570bf7af3228d8e5443ab14d03d9426da84fc",
+      "expires_at": "2026-10-28T16:57:06.344Z",
+      "created_at": "2026-10-28T14:57:06.344Z"
+    },
+    {
+      "id": 14,
+      "user_id": 1,
+      "token": "91dac45ed872620f975c58be923879bfab7f332c098fcb4aed9535737ef72693",
+      "expires_at": "2026-10-28T16:58:52.038Z",
+      "created_at": "2026-10-28T14:58:52.038Z"
+    },
+    {
+      "id": 15,
+      "user_id": 1,
+      "token": "37110a4f535675b6cd0caac3089efa1ffcd891a0eae83e7a4f113f21aa8bd361",
+      "expires_at": "2026-10-28T16:58:53.880Z",
+      "created_at": "2026-10-28T14:58:53.880Z"
+    },
+    {
+      "id": 17,
+      "user_id": 1,
+      "token": "79b5f74aaf06639edbf94adcdfef63afd11f11d457ce56c2c32417494943c636",
+      "expires_at": "2026-10-29T08:12:59.478Z",
+      "created_at": "2026-10-29T06:12:59.478Z"
+    },
+    {
+      "id": 18,
+      "user_id": 1,
+      "token": "761fcccc03a78f3601fffe22b7b3ad4509888e90cdd9083b41682b6970ed4182",
+      "expires_at": "2026-10-29T09:23:50.572Z",
+      "created_at": "2026-10-29T07:23:50.572Z"
+    },
+    {
+      "id": 19,
+      "user_id": 1,
+      "token": "b84ee544a50b44b7d5f7dd8ab7a6f79ebf841173d685897dcdae092b63185212",
+      "expires_at": "2026-10-29T09:23:51.584Z",
+      "created_at": "2026-10-29T07:23:51.584Z"
+    },
+    {
+      "id": 20,
+      "user_id": 1,
+      "token": "bafc8ad67189a1b9a138a0a14693dc8e57d2e73997dcbd3294af77a02a4b3277",
+      "expires_at": "2026-10-29T09:23:52.117Z",
+      "created_at": "2026-10-29T07:23:52.117Z"
+    },
+    {
+      "id": 21,
+      "user_id": 1,
+      "token": "0ea67e7f7b74cd900d1b6b62a836c6fa93d3cb5ad9b35ae944745b7cea208472",
+      "expires_at": "2026-10-29T09:23:53.888Z",
+      "created_at": "2026-10-29T07:23:53.888Z"
     }
   ],
   "products": [
@@ -65,8 +191,8 @@
       "category": "paper",
       "stock": 0,
       "is_active": 1,
-      "created_at": "2026-10-23T20:25:45.035Z",
-      "updated_at": "2026-10-23T20:25:45.035Z"
+      "created_at": "2026-10-27T07:32:49.034Z",
+      "updated_at": "2026-10-27T07:32:49.034Z"
     },
     {
       "id": 2,
@@ -76,8 +202,8 @@
       "category": "pens",
       "stock": 1,
       "is_active": 1,
-      "created_at": "2026-10-22T20:25:45.035Z",
-      "updated_at": "2026-10-22T20:25:45.035Z"
+      "created_at": "2026-10-26T07:32:49.034Z",
+      "updated_at": "2026-10-26T07:32:49.034Z"
     },
     {
       "id": 3,
@@ -87,8 +213,8 @@
       "category": "notebooks",
       "stock": 10,
       "is_active": 1,
-      "created_at": "2026-10-21T20:25:45.035Z",
-      "updated_at": "2026-10-21T20:25:45.035Z"
+      "created_at": "2026-10-25T07:32:49.034Z",
+      "updated_at": "2026-10-25T07:32:49.034Z"
     },
     {
       "id": 4,
@@ -98,8 +224,8 @@
       "category": "other",
       "stock": 999,
       "is_active": 1,
-      "created_at": "2026-10-20T20:25:45.035Z",
-      "updated_at": "2026-10-20T20:25:45.035Z"
+      "created_at": "2026-10-24T07:32:49.034Z",
+      "updated_at": "2026-10-24T07:32:49.034Z"
     },
     {
       "id": 5,
@@ -109,8 +235,8 @@
       "category": "paper",
       "stock": 0,
       "is_active": 1,
-      "created_at": "2026-10-19T20:25:45.035Z",
-      "updated_at": "2026-10-19T20:25:45.035Z"
+      "created_at": "2026-10-23T07:32:49.034Z",
+      "updated_at": "2026-10-23T07:32:49.034Z"
     },
     {
       "id": 6,
@@ -120,8 +246,8 @@
       "category": "pens",
       "stock": 1,
       "is_active": 1,
-      "created_at": "2026-10-18T20:25:45.035Z",
-      "updated_at": "2026-10-18T20:25:45.035Z"
+      "created_at": "2026-10-22T07:32:49.034Z",
+      "updated_at": "2026-10-22T07:32:49.034Z"
     },
     {
       "id": 7,
@@ -131,8 +257,8 @@
       "category": "notebooks",
       "stock": 10,
       "is_active": 1,
-      "created_at": "2026-10-17T20:25:45.035Z",
-      "updated_at": "2026-10-17T20:25:45.035Z"
+      "created_at": "2026-10-21T07:32:49.034Z",
+      "updated_at": "2026-10-21T07:32:49.034Z"
     },
     {
       "id": 8,
@@ -142,8 +268,8 @@
       "category": "other",
       "stock": 999,
       "is_active": 1,
-      "created_at": "2026-10-16T20:25:45.035Z",
-      "updated_at": "2026-10-16T20:25:45.035Z"
+      "created_at": "2026-10-20T07:32:49.034Z",
+      "updated_at": "2026-10-20T07:32:49.034Z"
     },
     {
       "id": 9,
@@ -153,8 +279,8 @@
       "category": "paper",
       "stock": 0,
       "is_active": 1,
-      "created_at": "2026-10-15T20:25:45.035Z",
-      "updated_at": "2026-10-15T20:25:45.035Z"
+      "created_at": "2026-10-19T07:32:49.034Z",
+      "updated_at": "2026-10-19T07:32:49.034Z"
     },
     {
       "id": 10,
@@ -164,8 +290,8 @@
       "category": "pens",
       "stock": 1,
       "is_active": 1,
-      "created_at": "2026-10-14T20:25:45.035Z",
-      "updated_at": "2026-10-14T20:25:45.035Z"
+      "created_at": "2026-10-18T07:32:49.034Z",
+      "updated_at": "2026-10-18T07:32:49.034Z"
     },
     {
       "id": 11,
@@ -175,8 +301,8 @@
       "category": "notebooks",
       "stock": 10,
       "is_active": 1,
-      "created_at": "2026-10-13T20:25:45.035Z",
-      "updated_at": "2026-10-13T20:25:45.035Z"
+      "created_at": "2026-10-17T07:32:49.034Z",
+      "updated_at": "2026-10-17T07:32:49.034Z"
     },
     {
       "id": 12,
@@ -186,8 +312,8 @@
       "category": "other",
       "stock": 999,
       "is_active": 1,
-      "created_at": "2026-10-12T20:25:45.035Z",
-      "updated_at": "2026-10-12T20:25:45.035Z"
+      "created_at": "2026-10-16T07:32:49.034Z",
+      "updated_at": "2026-10-16T07:32:49.034Z"
     },
     {
       "id": 13,
@@ -197,8 +323,8 @@
       "category": "paper",
       "stock": 0,
       "is_active": 1,
-      "created_at": "2026-10-11T20:25:45.035Z",
-      "updated_at": "2026-10-11T20:25:45.035Z"
+      "created_at": "2026-10-15T07:32:49.034Z",
+      "updated_at": "2026-10-15T07:32:49.034Z"
     },
     {
       "id": 14,
@@ -208,8 +334,8 @@
       "category": "pens",
       "stock": 1,
       "is_active": 1,
-      "created_at": "2026-10-10T20:25:45.035Z",
-      "updated_at": "2026-10-10T20:25:45.035Z"
+      "created_at": "2026-10-14T07:32:49.034Z",
+      "updated_at": "2026-10-14T07:32:49.034Z"
     },
     {
       "id": 15,
@@ -219,8 +345,8 @@
       "category": "notebooks",
       "stock": 10,
       "is_active": 1,
-      "created_at": "2026-10-09T20:25:45.035Z",
-      "updated_at": "2026-10-09T20:25:45.035Z"
+      "created_at": "2026-10-13T07:32:49.034Z",
+      "updated_at": "2026-10-13T07:32:49.034Z"
     },
     {
       "id": 16,
@@ -230,8 +356,8 @@
       "category": "other",
       "stock": 999,
       "is_active": 1,
-      "created_at": "2026-10-08T20:25:45.035Z",
-      "updated_at": "2026-10-08T20:25:45.035Z"
+      "created_at": "2026-10-12T07:32:49.035Z",
+      "updated_at": "2026-10-12T07:32:49.035Z"
     },
     {
       "id": 17,
@@ -241,8 +367,8 @@
       "category": "paper",
       "stock": 0,
       "is_active": 1,
-      "created_at": "2026-10-07T20:25:45.035Z",
-      "updated_at": "2026-10-07T20:25:45.035Z"
+      "created_at": "2026-10-11T07:32:49.035Z",
+      "updated_at": "2026-10-11T07:32:49.035Z"
     },
     {
       "id": 18,
@@ -252,8 +378,8 @@
       "category": "pens",
       "stock": 1,
       "is_active": 1,
-      "created_at": "2026-10-06T20:25:45.035Z",
-      "updated_at": "2026-10-06T20:25:45.035Z"
+      "created_at": "2026-10-10T07:32:49.035Z",
+      "updated_at": "2026-10-10T07:32:49.035Z"
     },
     {
       "id": 19,
@@ -263,8 +389,8 @@
       "category": "notebooks",
       "stock": 10,
       "is_active": 1,
-      "created_at": "2026-10-05T20:25:45.035Z",
-      "updated_at": "2026-10-05T20:25:45.035Z"
+      "created_at": "2026-10-09T07:32:49.035Z",
+      "updated_at": "2026-10-09T07:32:49.035Z"
     },
     {
       "id": 20,
@@ -274,8 +400,8 @@
       "category": "other",
       "stock": 999,
       "is_active": 1,
-      "created_at": "2026-10-04T20:25:45.035Z",
-      "updated_at": "2026-10-04T20:25:45.035Z"
+      "created_at": "2026-10-08T07:32:49.035Z",
+      "updated_at": "2026-10-08T07:32:49.035Z"
     },
     {
       "id": 21,
@@ -285,8 +411,8 @@
       "category": "paper",
       "stock": 0,
       "is_active": 1,
-      "created_at": "2026-10-03T20:25:45.035Z",
-      "updated_at": "2026-10-03T20:25:45.035Z"
+      "created_at": "2026-10-07T07:32:49.035Z",
+      "updated_at": "2026-10-07T07:32:49.035Z"
     },
     {
       "id": 22,
@@ -296,8 +422,8 @@
       "category": "pens",
       "stock": 1,
       "is_active": 1,
-      "created_at": "2026-10-02T20:25:45.035Z",
-      "updated_at": "2026-10-02T20:25:45.035Z"
+      "created_at": "2026-10-06T07:32:49.035Z",
+      "updated_at": "2026-10-06T07:32:49.035Z"
     },
     {
       "id": 23,
@@ -307,8 +433,8 @@
       "category": "notebooks",
       "stock": 10,
       "is_active": 1,
-      "created_at": "2026-10-01T20:25:45.035Z",
-      "updated_at": "2026-10-01T20:25:45.035Z"
+      "created_at": "2026-10-05T07:32:49.035Z",
+      "updated_at": "2026-10-05T07:32:49.035Z"
     },
     {
       "id": 24,
@@ -318,8 +444,8 @@
       "category": "other",
       "stock": 999,
       "is_active": 1,
-      "created_at": "2026-09-30T20:25:45.035Z",
-      "updated_at": "2026-09-30T20:25:45.035Z"
+      "created_at": "2026-10-04T07:32:49.035Z",
+      "updated_at": "2026-10-04T07:32:49.035Z"
     },
     {
       "id": 25,
@@ -329,8 +455,8 @@
       "category": "paper",
       "stock": 0,
       "is_active": 1,
-      "created_at": "2026-09-29T20:25:45.035Z",
-      "updated_at": "2026-09-29T20:25:45.035Z"
+      "created_at": "2026-10-03T07:32:49.035Z",
+      "updated_at": "2026-10-03T07:32:49.035Z"
     },
     {
       "id": 26,
@@ -340,8 +466,8 @@
       "category": "other",
       "stock": 5,
       "is_active": 0,
-      "created_at": "2026-09-23T20:25:45.035Z",
-      "updated_at": "2026-09-23T20:25:45.035Z"
+      "created_at": "2026-09-27T07:32:49.035Z",
+      "updated_at": "2026-09-27T07:32:49.035Z"
     },
     {
       "id": 27,
@@ -351,8 +477,8 @@
       "category": "other",
       "stock": 5,
       "is_active": 0,
-      "created_at": "2026-09-22T20:25:45.035Z",
-      "updated_at": "2026-09-22T20:25:45.035Z"
+      "created_at": "2026-09-26T07:32:49.035Z",
+      "updated_at": "2026-09-26T07:32:49.035Z"
     }
   ],
   "audit_log": [
@@ -361,20 +487,160 @@
       "user_id": 1,
       "action": "login",
       "payload": "{\"login\":\"anna\"}",
-      "created_at": "2026-10-24T20:25:45.372Z"
+      "created_at": "2026-10-28T07:32:50.942Z"
     },
     {
       "id": 2,
       "user_id": 1,
       "action": "login",
       "payload": "{\"login\":\"anna\"}",
-      "created_at": "2026-10-24T20:26:06.842Z"
+      "created_at": "2026-10-28T07:49:09.347Z"
+    },
+    {
+      "id": 3,
+      "user_id": 1,
+      "action": "login",
+      "payload": "{\"login\":\"anna\"}",
+      "created_at": "2026-10-28T08:19:40.099Z"
+    },
+    {
+      "id": 4,
+      "user_id": 1,
+      "action": "login",
+      "payload": "{\"login\":\"anna\"}",
+      "created_at": "2026-10-28T08:20:37.940Z"
+    },
+    {
+      "id": 5,
+      "user_id": 1,
+      "action": "login",
+      "payload": "{\"login\":\"anna\"}",
+      "created_at": "2026-10-28T08:21:34.462Z"
+    },
+    {
+      "id": 6,
+      "user_id": 1,
+      "action": "login",
+      "payload": "{\"login\":\"anna\"}",
+      "created_at": "2026-10-28T08:22:49.939Z"
+    },
+    {
+      "id": 7,
+      "user_id": 1,
+      "action": "login",
+      "payload": "{\"login\":\"anna\"}",
+      "created_at": "2026-10-28T08:23:11.553Z"
+    },
+    {
+      "id": 8,
+      "user_id": 1,
+      "action": "login",
+      "payload": "{\"login\":\"anna\"}",
+      "created_at": "2026-10-28T08:24:12.027Z"
+    },
+    {
+      "id": 9,
+      "user_id": 1,
+      "action": "login",
+      "payload": "{\"login\":\"anna\"}",
+      "created_at": "2026-10-28T13:54:17.473Z"
+    },
+    {
+      "id": 10,
+      "user_id": 1,
+      "action": "login",
+      "payload": "{\"login\":\"anna\"}",
+      "created_at": "2026-10-28T14:13:21.659Z"
+    },
+    {
+      "id": 11,
+      "user_id": 1,
+      "action": "login",
+      "payload": "{\"login\":\"anna\"}",
+      "created_at": "2026-10-28T14:51:41.291Z"
+    },
+    {
+      "id": 12,
+      "user_id": 1,
+      "action": "login",
+      "payload": "{\"login\":\"anna\"}",
+      "created_at": "2026-10-28T14:56:02.135Z"
+    },
+    {
+      "id": 13,
+      "user_id": 1,
+      "action": "login",
+      "payload": "{\"login\":\"anna\"}",
+      "created_at": "2026-10-28T14:57:06.353Z"
+    },
+    {
+      "id": 14,
+      "user_id": 1,
+      "action": "login",
+      "payload": "{\"login\":\"anna\"}",
+      "created_at": "2026-10-28T14:58:52.038Z"
+    },
+    {
+      "id": 15,
+      "user_id": 1,
+      "action": "login",
+      "payload": "{\"login\":\"anna\"}",
+      "created_at": "2026-10-28T14:58:53.880Z"
+    },
+    {
+      "id": 16,
+      "user_id": 1,
+      "action": "login",
+      "payload": "{\"login\":\"anna\"}",
+      "created_at": "2026-10-29T05:40:54.371Z"
+    },
+    {
+      "id": 17,
+      "user_id": 1,
+      "action": "logout",
+      "payload": "{}",
+      "created_at": "2026-10-29T05:41:23.388Z"
+    },
+    {
+      "id": 18,
+      "user_id": 1,
+      "action": "login",
+      "payload": "{\"login\":\"anna\"}",
+      "created_at": "2026-10-29T06:12:59.478Z"
+    },
+    {
+      "id": 19,
+      "user_id": 1,
+      "action": "login",
+      "payload": "{\"login\":\"anna\"}",
+      "created_at": "2026-10-29T07:23:50.572Z"
+    },
+    {
+      "id": 20,
+      "user_id": 1,
+      "action": "login",
+      "payload": "{\"login\":\"anna\"}",
+      "created_at": "2026-10-29T07:23:51.584Z"
+    },
+    {
+      "id": 21,
+      "user_id": 1,
+      "action": "login",
+      "payload": "{\"login\":\"anna\"}",
+      "created_at": "2026-10-29T07:23:52.117Z"
+    },
+    {
+      "id": 22,
+      "user_id": 1,
+      "action": "login",
+      "payload": "{\"login\":\"anna\"}",
+      "created_at": "2026-10-29T07:23:53.888Z"
     }
   ],
   "seq": {
     "users": 3,
-    "sessions": 2,
+    "sessions": 21,
     "products": 27,
-    "audit_log": 2
+    "audit_log": 22
   }
 }
